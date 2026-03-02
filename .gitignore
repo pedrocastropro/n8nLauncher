@@ -1,0 +1,6 @@
+.env
+.DS_Store
+n8n_data/
+
+# Credential files may contain secrets
+**/credentials/*.json
